@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>हमारे बारे में | Shree Shiv Shakti Enterprises</title>
+  <meta name="description" content="Shree Shiv Shakti Enterprises — Jaipur में solar panel installation और solar energy solutions।" />
+  <link rel="icon" href="assets/shree-shiv-shakti-logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    .about-hero-content {
+      position: relative;
+    }
+
+    .about-hero-title {
+      position: relative;
+      margin-bottom: 1.25rem !important;
+    }
+
+    .about-hero-title .hero-line-one {
+      display: block;
+      width: fit-content;
+      margin: -0.25rem auto 0.35rem;
+      text-align: center;
+      white-space: nowrap;
+      color: #fff;
+    }
+
+    .about-hero-title .hero-line-one > span {
+      color: #ffa500;
+    }
+
+    .about-hero-title .hero-line-two {
+      display: block;
+      text-align: center;
+      position: relative;
+      left: 0.85rem;
+      margin-top: 0.1rem;
+      color: #ffa500;
+    }
+
+    .about-hero-title .hero-line-two .hero-partner {
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .about-hero-title .hero-line-one {
+        margin: -0.15rem auto 0.25rem;
+        white-space: normal;
+      }
+    }
+
+    .about-cta {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(16, 185, 129, 0.22), transparent 28%),
+        linear-gradient(135deg, #062e23 0%, #064e3b 58%, #0b664f 100%);
+    }
+
+    .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+    @media(max-width:768px){ .stats-grid { grid-template-columns: 1fr 1fr; } }
+    .stat-card { text-align: center; background: #fff; border-radius: 20px; padding: 2rem 1rem; box-shadow: 0 4px 24px rgba(6,46,35,0.07); border: 1px solid rgba(6,78,59,0.09); }
+    .stat-num { font-family: 'Poppins',sans-serif; font-size: 2.6rem; font-weight: 900; color: #ffa500; display: block; line-height: 1; }
+    .stat-label { font-size: 0.88rem; color: #666; font-weight: 600; margin-top: 0.5rem; display: block; }
+    @media(max-width:580px) {
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+      .stat-card { min-width: 0; padding: 1.25rem 0.5rem; }
+      .stat-num { font-size: clamp(1.7rem, 8vw, 2.2rem); }
+      .stat-label { font-size: 0.76rem; overflow-wrap: anywhere; }
+    }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 1.4rem; }
+    .cert-card { background: #fff; border-radius: 16px; padding: 1.4rem 1.2rem; display: flex; align-items: center; gap: 1rem; box-shadow: 0 4px 20px rgba(6,46,35,0.07); border: 1px solid rgba(6,78,59,0.09); }
+    .cert-icon { font-size: 2rem; flex-shrink: 0; }
+    .cert-title { font-weight: 700; color: #062e23; font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .cert-body { font-size: 0.82rem; color: #666; }
+    .story-img { width:100%; border-radius: 24px; height: 420px; object-fit: cover; box-shadow: 0 24px 64px rgba(6,46,35,0.18); }
+    .badge-float { position: absolute; bottom: -1.5rem; right: -1rem; background: linear-gradient(135deg,#ffa500,#ff6b00); color: #fff; border-radius: 16px; padding: 1rem 1.4rem; box-shadow: 0 12px 32px rgba(255,165,0,0.3); }
+    .badge-float .num { font-size: 1.7rem; font-weight: 900; line-height: 1; }
+    .badge-float .lbl { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
+    .check-list { list-style: none; }
+    .check-list li { display: flex; gap: 0.7rem; margin-bottom: 0.9rem; color: #333; font-size: 0.95rem; align-items: flex-start; }
+    .check-list li span.chk { color: #ffa500; font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-img-wrap"><img src="assets/shree-shiv-shakti-logo.png" alt="" /></div>
+      <span class="nav-brand-name">Shree Shiv Shakti Enterprises</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">होम</a>
+      <a href="about.html" class="active">हमारे बारे में</a>
+      <a href="services.html">सेवाएं</a>
+      <a href="projects.html">प्रोजेक्ट्स</a>
+      <a href="calculator.html">कैलकुलेटर</a>
+      <a href="contact.html" class="nav-cta">संपर्क करें</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 होम</a>
+    <a href="about.html">ℹ️ हमारे बारे में</a>
+    <a href="services.html">⚡ सेवाएं</a>
+    <a href="projects.html">📸 प्रोजेक्ट्स</a>
+    <a href="calculator.html">🔢 कैलकुलेटर</a>
+    <a href="contact.html">📞 संपर्क करें</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <img class="page-hero-bg" src="https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?w=1600&q=80&auto=format&fit=crop" alt="Solar installation team" />
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="page-hero-tag">🌿 हमारी कहानी</div>
+    <h1 class="about-hero-title"><span class="hero-line-one">जयपुर का <span>भरोसेमंद</span></span><span class="hero-line-two">सोलर <span class="hero-partner">पार्टनर</span></span></h1>
+    <p>Shree Shiv Shakti Enterprises Jaipur में homes और businesses के लिए solar panel installation और solar energy solutions प्रदान करता है।</p>
+    <div class="breadcrumb">
+      <a href="index.html">होम</a>&nbsp;<i class="fas fa-chevron-right" style="font-size:0.65rem"></i>&nbsp;<span>हमारे बारे में</span>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-track">
+    <span class="trust-item"><i class="fas fa-bolt"></i> Solar Solutions</span>
+    <span class="trust-item"><i class="fas fa-home"></i> Residential Systems</span>
+    <span class="trust-item"><i class="fas fa-industry"></i> Commercial Systems</span>
+    <span class="trust-item"><i class="fas fa-star"></i> 4.9★ Google Rating</span>
+    <span class="trust-item"><i class="fas fa-phone"></i> Call for Enquiry</span>
+    <span class="trust-item"><i class="fab fa-whatsapp"></i> WhatsApp Enquiry</span>
+    <span class="trust-item"><i class="fas fa-bolt"></i> Solar Solutions</span>
+    <span class="trust-item"><i class="fas fa-home"></i> Residential Systems</span>
+    <span class="trust-item"><i class="fas fa-industry"></i> Commercial Systems</span>
+    <span class="trust-item"><i class="fas fa-star"></i> 4.9★ Google Rating</span>
+    <span class="trust-item"><i class="fas fa-phone"></i> Call for Enquiry</span>
+    <span class="trust-item"><i class="fab fa-whatsapp"></i> WhatsApp Enquiry</span>
+  </div>
+</div>
+
+<!-- OUR STORY -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;gap:4rem;">
+      <div>
+        <span class="section-tag">📖 हमारी कहानी</span>
+        <h2 class="section-title text-left">Shree Shiv Shakti Enterprises के बारे में</h2>
+        <p style="color:#555;line-height:1.85;margin-bottom:1.2rem;">Shree Shiv Shakti Enterprises Jaipur में solar panel installation और solar energy solutions उपलब्ध कराने वाली स्थानीय service business है।</p>
+        <p style="color:#555;line-height:1.85;margin-bottom:1.6rem;">हम homes और businesses को उनकी requirement के अनुसार system selection, installation और enquiry support में मदद करते हैं। उपलब्ध brands, warranty और technical specifications की जानकारी आपसे directly confirm की जाएगी।</p>
+        <ul class="check-list">
+          <li><span class="chk">✦</span> Shop No. 4, Govind Plaza, Near Viverio School, Tirupati Town, Jhotwara, Jaipur</li>
+          <li><span class="chk">✦</span> Google Profile: Open; Closing Time 10 PM</li>
+          <li><span class="chk">✦</span> Phone: +91 96802 84001</li>
+          <li><span class="chk">✦</span> Google Rating: 4.9★ — 41 Reviews</li>
+        </ul>
+        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="contact.html" class="btn-primary"><i class="fas fa-phone"></i> Free Consultation</a>
+          <a href="services.html" class="btn-secondary"><i class="fas fa-bolt"></i> हमारी सेवाएं</a>
+        </div>
+      </div>
+      <div style="position:relative;">
+        <img class="story-img" src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=700&q=80&auto=format&fit=crop" alt="Solar installation Jaipur" loading="lazy" />
+        <div class="badge-float">
+          <div class="num">4.9★</div>
+          <div class="lbl">Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">📊 हमारी उपलब्धियां</span>
+      <h2 class="section-title">Numbers जो बोलते हैं</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><span class="stat-num">4.9★</span><span class="stat-label">Google Rating</span></div>
+      <div class="stat-card"><span class="stat-num">41</span><span class="stat-label">Google Reviews</span></div>
+      <div class="stat-card"><span class="stat-num">5kW+</span><span class="stat-label">System Options</span></div>
+      <div class="stat-card"><span class="stat-num">10 PM</span><span class="stat-label">Closing Time</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO BG: MISSION -->
+<section class="section-photo-bg">
+  <img class="pbg-img" src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1600&q=80&auto=format&fit=crop" alt="Solar field Rajasthan" />
+  <div class="pbg-overlay"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">🎯 हमारा मिशन</span>
+      <h2 class="section-title">हर छत पर सूरज की ऊर्जा</h2>
+      <p class="section-desc">हमारा उद्देश्य Jaipur में homes और businesses के लिए साफ solar energy solutions की information और enquiry support उपलब्ध करवाना है।</p>
+    </div>
+    <div class="grid-3" style="margin-top:2rem;">
+      <div class="glass-card">
+        <span class="glass-icon">🌞</span>
+        <h3>Clean Energy</h3>
+        <p>Solar energy installations homes और businesses को clean energy option provide कर सकते हैं।</p>
+      </div>
+      <div class="glass-card">
+        <span class="glass-icon">💰</span>
+        <h3>Transparent Guidance</h3>
+        <p>System size, brand, warranty और subsidy details की जानकारी confirm करके share की जाती है।</p>
+      </div>
+      <div class="glass-card">
+        <span class="glass-icon">🤝</span>
+        <h3>Customer Support</h3>
+        <p>Solar enquiry और installation support के लिए direct call या WhatsApp से संपर्क करें।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">🏅 सर्टिफिकेशन</span>
+      <h2 class="section-title">Solar Service Information</h2>
+      <p class="section-desc">Technical specifications और certifications की पुष्टि client के साथ separately की जाती है।</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card"><div class="cert-icon">☀️</div><div><div class="cert-title">Solar Systems</div><div class="cert-body">Residential और commercial solar enquiry support</div></div></div>
+      <div class="cert-card"><div class="cert-icon">🏠</div><div><div class="cert-title">System Options</div><div class="cert-body">On-Grid, Off-Grid और Hybrid availability confirm करें</div></div></div>
+      <div class="cert-card"><div class="cert-icon">⭐</div><div><div class="cert-title">Google Rating</div><div class="cert-body">4.9★ rating, 41 Google reviews</div></div></div>
+      <div class="cert-card"><div class="cert-icon">🛡️</div><div><div class="cert-title">Warranty Details</div><div class="cert-body">Solar panel और installation warranty details confirm करें</div></div></div>
+      <div class="cert-card"><div class="cert-icon">🔌</div><div><div class="cert-title">Net Metering</div><div class="cert-body">Net metering process और eligibility की guidance</div></div></div>
+      <div class="cert-card"><div class="cert-icon">💚</div><div><div class="cert-title">Subsidy Assistance</div><div class="cert-body">Current subsidy rules और assistance details confirm करें</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO BG: WHY SHREE SHIV SHAKTI ENTERPRISES -->
+<section class="section-photo-bg">
+  <img class="pbg-img" src="https://images.unsplash.com/photo-1584704135557-d0bf8b282c14?w=1600&q=80&auto=format&fit=crop" alt="Solar installation" />
+  <div class="pbg-overlay"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">🏆 हमें क्यों चुनें</span>
+      <h2 class="section-title">Shree Shiv Shakti Enterprises क्यों है सबसे बेहतर?</h2>
+    </div>
+    <div class="grid-4">
+      <div class="glass-card"><span class="glass-icon">⚡</span><h3>Solar Consultation</h3><p>Requirement के अनुसार system discussion</p></div>
+      <div class="glass-card"><span class="glass-icon">📋</span><h3>Subsidy Guidance</h3><p>Current eligibility और process information</p></div>
+      <div class="glass-card"><span class="glass-icon">💰</span><h3>Transparent Enquiry</h3><p>Pricing और specifications की direct confirmation</p></div>
+      <div class="glass-card"><span class="glass-icon">🔧</span><h3>Service Support</h3><p>Call या WhatsApp पर service enquiry</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section about-cta">
+  <div class="container">
+    <h2>हमसे मिलें — Free Consultation!</h2>
+    <p>Shop No. 4, Govind Plaza, Near Viverio School, Tirupati Town, Jhotwara, Jaipur<br/>आज ही call करें और free site survey book करें।</p>
+    <div class="cta-btns">
+      <a href="tel:+919680284001" class="btn-cta-white"><i class="fas fa-phone"></i> 09680284001</a>
+      <a href="https://wa.me/919680284001" target="_blank" class="btn-cta-dark"><i class="fab fa-whatsapp"></i> WhatsApp करें</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="margin-bottom:1.2rem;"><div class="logo-img-wrap" style="display:inline-flex;"><img src="assets/shree-shiv-shakti-logo.png" alt="Shree Shiv Shakti Enterprises" /></div></div>
+        <p style="font-size:0.9rem;line-height:1.7;">Jaipur में solar system consultation और installation enquiry। Technical और warranty details separately confirm करें।</p>
+        <div class="footer-social">
+          <a href="https://wa.me/919680284001" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+919680284001"><i class="fas fa-phone"></i></a>
+          <a href="https://wa.me/919680284001"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">होम</a></li>
+          <li><a href="about.html">हमारे बारे में</a></li>
+          <li><a href="services.html">सेवाएं</a></li>
+          <li><a href="projects.html">प्रोजेक्ट्स</a></li>
+          <li><a href="calculator.html">कैलकुलेटर</a></li>
+          <li><a href="contact.html">संपर्क करें</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>सेवाएं</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Residential Solar</a></li>
+          <li><a href="services.html">Commercial Solar</a></li>
+          <li><a href="services.html">Agricultural Solar</a></li>
+          <li><a href="services.html">Hybrid System</a></li>
+          <li><a href="services.html">Net Metering</a></li>
+          <li><a href="services.html">AMC & Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>संपर्क</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Shop No. 4, Govind Plaza, Near Viverio School, Tirupati Town, Jhotwara, Jaipur — 302012</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><a href="tel:+919680284001" style="color:inherit;text-decoration:none;">+91 96802 84001</a></div>
+        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/919680284001" target="_blank" style="color:inherit;text-decoration:none;">WhatsApp Chat</a></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Open; Closing Time 10 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Shree Shiv Shakti Enterprises. All rights reserved.</span>
+      <span>🌞 Powered by Solar Energy | Jaipur, Rajasthan</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919680284001" class="wa-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.background = window.scrollY > 50 ? 'rgba(255,255,255,0.98)' : 'rgba(255,255,255,0.97)';
+});
+</script>
+</body>
+</html>
